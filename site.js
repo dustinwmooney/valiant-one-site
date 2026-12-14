@@ -30,7 +30,7 @@ document.querySelectorAll('[data-service]').forEach(button => button.addEventLis
   $('#serviceName').textContent=name;
   $('#question').textContent=question;
   $('#deliverables').replaceChildren(...items.map(text => {const item=document.createElement('li');item.textContent=text;return item}));
-  $('#inquire').href='mailto:dustin@valiantone.io?subject='+encodeURIComponent('Valiant One inquiry — '+name);
+  $('#inquire').href=$('.email a').href+'?subject='+encodeURIComponent('Valiant One inquiry — '+name);
   dialog.showModal();
   dialog.scrollTop=0;
 }));
